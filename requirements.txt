@@ -1,0 +1,6 @@
+google-genai
+mysql-connector-python
+pandas
+streamlit
+python-dotenv
+plotly

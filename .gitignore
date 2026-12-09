@@ -1,0 +1,21 @@
+# Environment & Secrets
+.env
+.env.local
+*.pem
+
+# Local User & Session JSON Storage
+data/*.json
+
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
