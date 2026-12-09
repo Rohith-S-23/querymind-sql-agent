@@ -832,7 +832,7 @@ if st.session_state.current_user is None:
             with st.form("signup_form"):
                 st.markdown("#### Create company account")
                 st.caption("Set up your personal QueryMind workspace in seconds.")
-                name_up = st.text_input("Full Name", placeholder="Rohith S")
+                name_up = st.text_input("Full Name", placeholder="Your Name")
                 email_up = st.text_input("Work Email", placeholder="you@company.com")
                 pw_up = st.text_input("Create Password", type="password", placeholder="Minimum 4 characters")
                 created = st.form_submit_button("✦  Create Account & Enter", use_container_width=True)
